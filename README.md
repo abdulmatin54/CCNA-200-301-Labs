@@ -1,2 +1,1 @@
-# CCNA-Labs
-Hands-on CCNA 200-301 Packet Tracer labs , documenting each topology with step-by-step configurations, verification outputs, and troubleshooting notes.
+CCNA labs cover configuring Cisco routers/switches, IPv4/IPv6 subnetting, VLANs, Inter-VLAN routing, STP, EtherChannel, static routing, OSPFv2, HSRP, DHCP, NAT/PAT, NTP/Syslog/SNMP, ACLs, port security, DHCP snooping, DAI, WLANs, and GRE tunnels to verify real-world network connectivity.
